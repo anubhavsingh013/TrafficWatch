@@ -1,0 +1,15 @@
+# Backend env & local dev config (contains DB / admin credentials)
+backend/.env
+backend/.env.*
+backend/src/main/resources/application-dev.properties
+
+# Frontend env files
+frontEnd/.env
+frontEnd/.env.*
+
+# Root IDE / OS files
+.cursor/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
